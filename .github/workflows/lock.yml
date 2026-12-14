@@ -18,7 +18,7 @@ jobs:
     steps:
       - name: Lock Issues
         if: github.repository == 'htr-tech/zphisher' && github.ref == 'refs/heads/master'
-        uses: dessant/lock-threads@v3
+        uses: dessant/lock-threads@e460dfeb36e731f3aeb214be6b0c9a9d9a67eda6
         with:
           process-only: 'issues'
           issue-inactive-days: '30'
